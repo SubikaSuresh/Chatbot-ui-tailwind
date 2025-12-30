@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Chat UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-slate-200 min-h-screen">
+
+<div class="flex h-screen">
+
+  <!-- SIDEBAR -->
+  <aside class="hidden md:flex w-72 bg-slate-900/80 backdrop-blur border-r border-slate-800 flex-col">
+    <div class="p-6 text-xl font-bold text-white">
+      🤖 AI Chat
+    </div>
+
+    <div class="px-4 text-sm text-slate-400 mb-2">Recent Chats</div>
+
+    <div class="flex-1 px-3 space-y-2 overflow-y-auto">
+      <div class="p-3 rounded-lg bg-slate-800 hover:bg-slate-700 cursor-pointer">
+        SaaS Landing Page
+      </div>
+      <div class="p-3 rounded-lg bg-slate-800 hover:bg-slate-700 cursor-pointer">
+        Hackathon Ideas
+      </div>
+      <div class="p-3 rounded-lg bg-slate-800 hover:bg-slate-700 cursor-pointer">
+        SQL Problems
+      </div>
+    </div>
+
+    <div class="p-4 border-t border-slate-800">
+      <button class="w-full bg-indigo-600 py-2 rounded-lg hover:bg-indigo-500">
+        + New Chat
+      </button>
+    </div>
+  </aside>
+
+  <!-- CHAT AREA -->
+  <main class="flex-1 flex flex-col">
+
+    <!-- HEADER -->
+    <header class="px-6 py-4 border-b border-slate-800 flex items-center justify-between bg-slate-900/60 backdrop-blur">
+      <div>
+        <h1 class="text-lg font-semibold text-white">AI Assistant</h1>
+        <p class="text-xs text-slate-400">Smart • Fast • Reliable</p>
+      </div>
+      <span class="text-xs px-3 py-1 bg-green-500/20 text-green-400 rounded-full">
+        Online
+      </span>
+    </header>
+
+    <!-- CHAT -->
+    <section class="flex-1 overflow-y-auto px-6 py-8 space-y-8">
+
+      <!-- BOT -->
+      <div class="flex gap-4 group">
+        <div class="h-9 w-9 rounded-full bg-indigo-600 flex items-center justify-center font-bold">
+          AI
+        </div>
+        <div class="bg-slate-800 p-5 rounded-2xl max-w-xl relative">
+          <p>Hello 👋  
+            I’m your AI assistant. Ask me anything — design, coding, ideas, or learning.</p>
+
+          <div class="absolute -bottom-6 left-2 opacity-0 group-hover:opacity-100 transition text-xs text-slate-400">
+            👍 👎 Copy
+          </div>
+        </div>
+      </div>
+
+      <!-- USER -->
+      <div class="flex gap-4 justify-end group">
+        <div class="bg-indigo-600 p-5 rounded-2xl max-w-xl">
+          Make the UI more interactive and premium.
+        </div>
+        <div class="h-9 w-9 rounded-full bg-slate-700 flex items-center justify-center font-bold">
+          U
+        </div>
+      </div>
+
+      <!-- BOT RESPONSE -->
+      <div class="flex gap-4 group">
+        <div class="h-9 w-9 rounded-full bg-indigo-600 flex items-center justify-center font-bold">
+          AI
+        </div>
+        <div class="bg-slate-800 p-5 rounded-2xl max-w-xl space-y-3">
+          <p>
+            Done ✨ This UI now includes micro-interactions, sidebar navigation,
+            hover actions, and a clean SaaS-grade layout.
+          </p>
+
+          <!-- TYPING INDICATOR -->
+          <div class="flex gap-1">
+            <span class="w-2 h-2 bg-slate-400 rounded-full animate-bounce"></span>
+            <span class="w-2 h-2 bg-slate-400 rounded-full animate-bounce delay-150"></span>
+            <span class="w-2 h-2 bg-slate-400 rounded-full animate-bounce delay-300"></span>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROMPT SUGGESTIONS -->
+      <div class="flex flex-wrap gap-3 pt-6">
+        <span class="px-4 py-2 bg-slate-800 rounded-full hover:bg-slate-700 cursor-pointer">
+          🎨 Design a dashboard
+        </span>
+        <span class="px-4 py-2 bg-slate-800 rounded-full hover:bg-slate-700 cursor-pointer">
+          🚀 Startup ideas
+        </span>
+        <span class="px-4 py-2 bg-slate-800 rounded-full hover:bg-slate-700 cursor-pointer">
+          💻 React + Tailwind
+        </span>
+        <span class="px-4 py-2 bg-slate-800 rounded-full hover:bg-slate-700 cursor-pointer">
+          📊 SQL queries
+        </span>
+      </div>
+
+    </section>
+
+    <!-- INPUT -->
+    <footer class="border-t border-slate-800 p-6 bg-slate-900/60 backdrop-blur">
+      <div class="flex items-center gap-4 bg-slate-800 rounded-xl px-5 py-4">
+        <input
+          type="text"
+          placeholder="Ask something smart..."
+          class="flex-1 bg-transparent outline-none placeholder-slate-400"
+        />
+        <button class="bg-indigo-600 px-6 py-2 rounded-lg hover:bg-indigo-500">
+          Send
+        </button>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+</body>
+</html>
